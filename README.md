@@ -1,7 +1,7 @@
 # one-minute-a-day-privacy-policy-english
 # Privacy Policy
 
-Masahiro Takata establishes this Privacy Policy ("Policy") regarding the handling of user information in the iOS application "One-minute-a-day-App" ("the App").
+Masahiro Takata establishes this Privacy Policy ("Policy") regarding the handling of user information in the iOS application "One-minute-a-day" ("the App").
 
 ## 1. Information We Collect
 
